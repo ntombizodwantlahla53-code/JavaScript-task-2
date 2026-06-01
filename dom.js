@@ -22,7 +22,7 @@ SubmitButton.addEventListener('click', () => {
 
   let grade;
   if (mark >= 80) grade = 'Distinction';
-  else if (mark >= 70) grade = 'Merit';
+  else if (mark >= 65) grade = 'Merit';
   else if (mark >= 50) grade = 'Pass';
   else grade = 'Fail';
 
